@@ -1,0 +1,9 @@
+# Creative
+
+What will my work bring in this year?
+
+Pieces, shows and gigs, with the gallery's or agent's share, deposits and royalties, and what an hour really pays.
+
+- Not open yet. A person can ask for it at https://creative.yearyield.dev/ and get an email when it opens.
+- Every industry: https://yearyield.dev/llms.txt
+- Made by Magnitude Inc., as part of OpenOrigin (https://openorigin.sh).
